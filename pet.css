@@ -23,10 +23,10 @@ body:before {
     transform: translateX(100vw) scaleX(1);
   }
   49% {
-    transform: translateX(-70px) scaleX(1);
+    transform: translateX(-210px) scaleX(1);
   }
   50% {
-    transform: translateX(-70px) scaleX(-1);
+    transform: translateX(-210px) scaleX(-1);
   }
   99% {
     transform: translateX(100vw) scaleX(-1);
