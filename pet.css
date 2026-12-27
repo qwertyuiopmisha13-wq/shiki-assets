@@ -1,14 +1,15 @@
+/* Десктопная версия (большие мониторы) */
 body:before {
   content: "" !important;
   display: block !important;
   position: fixed !important;
   top: auto !important;
-  bottom: -18 !important;
+  bottom: -18px !important;
   left: 0 !important;
   width: 200px !important;
   height: 200px !important;
   background-color: transparent !important;
-  background-image: url(https://raw.githubusercontent.com/qwertyuiopmisha13-wq/shiki-assets/main/Idle_v3_running_south-west.gif) !important;
+  background-image: url("https://raw.githubusercontent.com/qwertyuiopmisha13-wq/shiki-assets/main/Idle_v3_running_south-west.gif") !important;
   background-size: contain !important;
   background-repeat: no-repeat !important;
   background-position: bottom center !important;
@@ -27,6 +28,34 @@ body:before {
   }
   50% {
     transform: translateX(-210px) scaleX(-1);
+  }
+  99% {
+    transform: translateX(100vw) scaleX(-1);
+  }
+  100% {
+    transform: translateX(100vw) scaleX(1);
+  }
+}
+
+/* Адаптация для смартфонов и планшетов (экраны уже 768px) */
+@media screen and (max-width: 768px) {
+  body:before {
+    width: 75px !important;
+    height: 75px !important;
+    bottom: -6px !important; /* Пропорционально уменьшаем сдвиг вниз */
+    animation: run-left-then-right-mob 18s linear infinite !important; /* Ускоряем, так как экран узкий */
+  }
+}
+
+@keyframes run-left-then-right-mob {
+  0% {
+    transform: translateX(100vw) scaleX(1);
+  }
+  49% {
+    transform: translateX(-85px) scaleX(1);
+  }
+  50% {
+    transform: translateX(-85px) scaleX(-1);
   }
   99% {
     transform: translateX(100vw) scaleX(-1);
