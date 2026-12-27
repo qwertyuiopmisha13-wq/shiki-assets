@@ -42,7 +42,7 @@ body:before {
   body:before {
     width: 75px !important;
     height: 75px !important;
-    bottom: -6px !important; /* Пропорционально уменьшаем сдвиг вниз */
+    bottom: -10px !important; /* Пропорционально уменьшаем сдвиг вниз */
     animation: run-left-then-right-mob 18s linear infinite !important; /* Ускоряем, так как экран узкий */
   }
 }
