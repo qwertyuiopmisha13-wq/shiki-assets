@@ -1,0 +1,37 @@
+body:before {
+  content: "" !important;
+  display: block !important;
+  position: fixed !important;
+  top: auto !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  width: 64px !important;
+  height: 64px !important;
+  background-color: transparent !important;
+  background-image: url(https://raw.githubusercontent.com/qwertyuiopmisha13-wq/shiki-assets/main/Idle_v3_running_south-west.gif) !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: bottom center !important;
+  image-rendering: pixelated;
+  z-index: 99999 !important;
+  pointer-events: none !important;
+  animation: run-left-then-right 25s linear infinite !important;
+}
+
+@keyframes run-left-then-right {
+  0% {
+    transform: translateX(100vw) scaleX(1);
+  }
+  49% {
+    transform: translateX(-70px) scaleX(1);
+  }
+  50% {
+    transform: translateX(-70px) scaleX(-1);
+  }
+  99% {
+    transform: translateX(100vw) scaleX(-1);
+  }
+  100% {
+    transform: translateX(100vw) scaleX(1);
+  }
+}
