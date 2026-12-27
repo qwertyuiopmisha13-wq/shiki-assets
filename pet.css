@@ -5,8 +5,8 @@ body:before {
   top: auto !important;
   bottom: 0 !important;
   left: 0 !important;
-  width: 64px !important;
-  height: 64px !important;
+  width: 200px !important;
+  height: 200px !important;
   background-color: transparent !important;
   background-image: url(https://raw.githubusercontent.com/qwertyuiopmisha13-wq/shiki-assets/main/Idle_v3_running_south-west.gif) !important;
   background-size: contain !important;
@@ -15,7 +15,7 @@ body:before {
   image-rendering: pixelated;
   z-index: 99999 !important;
   pointer-events: none !important;
-  animation: run-left-then-right 25s linear infinite !important;
+  animation: run-left-then-right 50s linear infinite !important;
 }
 
 @keyframes run-left-then-right {
