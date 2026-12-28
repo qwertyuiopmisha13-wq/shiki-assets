@@ -133,23 +133,24 @@ body:before {
   max-height: none !important;
   object-fit: cover !important;
 }
-/* Гифка в пустую область под графиком «Время за аниме и мангой» */
-.p-profiles-show .lifetime:after {
+/* Гифка под графиком активности с чёткими пикселями */
+.p-profiles-show .profile-content .c-left:after {
   content: "" !important;
   display: block !important;
   width: 100% !important;
-  height: 220px !important; /* Высота блока под гифку (можешь поменять под пропорции картинки) */
-  margin-top: 16px !important;
+  height: 230px !important;
+  margin-top: 20px !important;
   background-image: url(https://i.ibb.co/v4PdrNGq/16-bit-pixel-art-chi-custom-16-bit-pixel-art-slapstick-loo-south.gif) !important;
-  background-size: contain !important; /* Поменяй на cover, если хочешь, чтобы гифка заполнила блок без полей */
+  background-size: contain !important;
   background-repeat: no-repeat !important;
   background-position: center center !important;
-  border-radius: 12px !important; /* Плавное скругление углов, как у аватарок */
+  image-rendering: -moz-crisp-edges !important;
+  image-rendering: pixelated !important;
 }
 
-/* На телефонах делаем гифку чуть компактнее по высоте */
 @media screen and (max-width: 768px) {
-  .p-profiles-show .lifetime:after {
-    height: 160px !important;
+  .p-profiles-show .profile-content .c-left:after {
+    height: 170px !important;
+    margin-top: 12px !important;
   }
 }
