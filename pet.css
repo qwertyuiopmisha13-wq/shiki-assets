@@ -66,45 +66,53 @@ body:before {
 }
 /* === ДОСТИЖЕНИЯ В ПРОФИЛЕ === */
 
-/* 1. Полностью скрываем колонки «Жанровые» и «Авторы» (и любые пустые), пока в них нет ни одного полученного ранга */
+/* 1. Полностью скрываем колонки «Жанровые» и «Авторы», пока в них нет ни одного полученного ранга */
 .p-profiles-show .achievements .c-column:not(:has(.level-1, .level-2, .level-3, .level-4)) {
   display: none !important;
 }
 
-/* 2. Растягиваем оставшиеся «Общие» и «Франшизы» на всю ширину блока (100% вместо 50%) */
+/* 2. Выстраиваем оставшиеся «Общие» и «Франшизы» друг под другом на всю ширину (100%) */
 .p-profiles-show .achievements .cc-2 {
   display: flex !important;
-  flex-wrap: wrap !important;
+  flex-direction: column !important;
   gap: 16px !important;
 }
 
 .p-profiles-show .achievements .cc-2 > .c-column {
-  flex: 1 1 48% !important;
-  width: auto !important;
+  width: 100% !important;
   margin: 0 !important;
 }
 
-/* 3. Делаем карточки в «Общих» и «Франшизах» в 2 раза крупнее (по 4 крупных карточки на всю ширину) */
+/* 3. Увеличиваем карточки в 2 раза: по 4 крупные карточки в ряд вместо 8 */
 .p-profiles-show .achievements .cc-achievements,
 .p-profiles-show .achievements .cc-franchises,
 .p-profiles-show .achievements .cc-authors {
   display: grid !important;
   grid-template-columns: repeat(4, 1fr) !important;
-  gap: 12px !important;
+  gap: 14px !important;
   width: 100% !important;
 }
 
+/* Убираем ограничения ширины и высоты у самих картинок достижений, чтобы они реально выросли в 2 раза */
 .p-profiles-show .achievements .b-badge {
   width: 100% !important;
+  max-width: none !important;
   margin: 0 !important;
 }
 
-/* 4. Когда в «Жанровых» или «Авторах» появится 1-й ранг, секция откроется, но серые неполученные карточки внутри останутся скрытыми */
+.p-profiles-show .achievements .b-badge img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: cover !important;
+}
+
+/* 4. Скрываем серые неполученные карточки внутри открытых секций */
 .p-profiles-show .achievements .b-badge:not(.level-1):not(.level-2):not(.level-3):not(.level-4) {
   display: none !important;
 }
 
-/* Адаптация достижений для телефонов (по 2 крупные карточки в ряд) */
+/* Адаптация для телефонов: по 2 крупные карточки в ряд */
 @media screen and (max-width: 768px) {
   .p-profiles-show .achievements .cc-achievements,
   .p-profiles-show .achievements .cc-franchises,
