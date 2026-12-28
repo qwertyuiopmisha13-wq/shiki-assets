@@ -64,3 +64,51 @@ body:before {
     transform: translateX(100vw) scaleX(1);
   }
 }
+/* === ДОСТИЖЕНИЯ В ПРОФИЛЕ === */
+
+/* 1. Полностью скрываем колонки «Жанровые» и «Авторы» (и любые пустые), пока в них нет ни одного полученного ранга */
+.p-profiles-show .achievements .c-column:not(:has(.level-1, .level-2, .level-3, .level-4)) {
+  display: none !important;
+}
+
+/* 2. Растягиваем оставшиеся «Общие» и «Франшизы» на всю ширину блока (100% вместо 50%) */
+.p-profiles-show .achievements .cc-2 {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 16px !important;
+}
+
+.p-profiles-show .achievements .cc-2 > .c-column {
+  flex: 1 1 48% !important;
+  width: auto !important;
+  margin: 0 !important;
+}
+
+/* 3. Делаем карточки в «Общих» и «Франшизах» в 2 раза крупнее (по 4 крупных карточки на всю ширину) */
+.p-profiles-show .achievements .cc-achievements,
+.p-profiles-show .achievements .cc-franchises,
+.p-profiles-show .achievements .cc-authors {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 12px !important;
+  width: 100% !important;
+}
+
+.p-profiles-show .achievements .b-badge {
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+/* 4. Когда в «Жанровых» или «Авторах» появится 1-й ранг, секция откроется, но серые неполученные карточки внутри останутся скрытыми */
+.p-profiles-show .achievements .b-badge:not(.level-1):not(.level-2):not(.level-3):not(.level-4) {
+  display: none !important;
+}
+
+/* Адаптация достижений для телефонов (по 2 крупные карточки в ряд) */
+@media screen and (max-width: 768px) {
+  .p-profiles-show .achievements .cc-achievements,
+  .p-profiles-show .achievements .cc-franchises,
+  .p-profiles-show .achievements .cc-authors {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
