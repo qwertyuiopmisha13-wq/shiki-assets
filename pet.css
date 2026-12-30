@@ -154,3 +154,44 @@ body:before {
     margin-top: 12px !important;
   }
 }
+/* 1. Первая гифка (Канамэ и Сосукэ) под графиком активности */
+.p-profiles-show .profile-content .c-left:after {
+  content: "" !important;
+  display: block !important;
+  width: 100% !important;
+  height: 155px !important; /* Чуть уменьшили высоту, чтобы поместилась вторая гифка */
+  margin-top: 12px !important;
+  background-image: url("ССЫЛКА_НА_ГИФКУ_С_КАНАМЭ") !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  image-rendering: -moz-crisp-edges !important;
+  image-rendering: pixelated !important;
+}
+
+/* 2. Вторая гифка (Кирито и Асуна) ровно ПОД первой гифкой */
+.p-profiles-show .lifetime:after {
+  content: "" !important;
+  display: block !important;
+  order: 99 !important; /* Ставит гифку строго в самый низ блока графика */
+  width: 100% !important;
+  height: 175px !important; /* Высота для второй гифки */
+  margin-top: 12px !important;
+  background-image: url(https://i.ibb.co/cSh6Ckmq/Idle-custom-16-bit-pixel-art-idle-animatio-south.gif) !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  border-radius: 10px !important;
+  image-rendering: -moz-crisp-edges !important;
+  image-rendering: pixelated !important;
+}
+
+/* Адаптация обеих гифок для смартфонов */
+@media screen and (max-width: 768px) {
+  .p-profiles-show .profile-content .c-left:after {
+    height: 130px !important;
+  }
+  .p-profiles-show .lifetime:after {
+    height: 145px !important;
+  }
+}
