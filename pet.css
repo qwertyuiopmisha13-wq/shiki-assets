@@ -138,12 +138,12 @@ body:before {
   content: "" !important;
   display: block !important;
   width: 100% !important;
-  height: 335px !important; /* Общая высота контейнера под две гифки */
+  height: 530px !important; /* Общая высота контейнера под две гифки */
   margin-top: 16px !important;
   background-image: 
     url(https://i.ibb.co/v4PdrNGq/16-bit-pixel-art-chi-custom-16-bit-pixel-art-slapstick-loo-south.gif),
     url(https://i.ibb.co/cSh6Ckmq/Idle-custom-16-bit-pixel-art-idle-animatio-south.gif) !important;
-  background-size: auto 155px, auto 165px !important; /* Высота верхней (Канамэ) и нижней (Кирито и Асуна) */
+  background-size: auto 155px, auto 370px !important; /* Высота верхней (Канамэ) и нижней (Кирито и Асуна) */
   background-repeat: no-repeat, no-repeat !important;
   background-position: top center, bottom center !important;
   image-rendering: -moz-crisp-edges !important;
